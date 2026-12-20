@@ -1,0 +1,93 @@
+{
+  "_note": "General educational tips only. Recycling rules differ from city to city, so please check your local rules.",
+  "battery": {
+    "title": "Battery",
+    "group": "Hazardous waste",
+    "tips": [
+      "Do not throw batteries in normal household trash.",
+      "Keep used batteries in a dry container until you can hand them over.",
+      "Take them to a battery collection point or an electronics shop that accepts them, if available in your area."
+    ]
+  },
+  "biological": {
+    "title": "Biological (food and organic waste)",
+    "group": "Organic waste",
+    "tips": [
+      "Keep food and garden waste separate from dry recyclables.",
+      "It can be composted at home if you have space.",
+      "Do not mix it with paper or plastic, because wet waste spoils them."
+    ]
+  },
+  "cardboard": {
+    "title": "Cardboard",
+    "group": "Dry recyclable",
+    "tips": [
+      "Flatten the boxes to save space.",
+      "Keep cardboard dry and clean.",
+      "Greasy or food-soaked cardboard is usually not recyclable."
+    ]
+  },
+  "clothes": {
+    "title": "Clothes",
+    "group": "Reuse / donate",
+    "tips": [
+      "Clothes in good condition can be donated or passed on.",
+      "Old clothes can be reused as cleaning cloths.",
+      "Do not put clothes in the plastic or paper recycling."
+    ]
+  },
+  "glass": {
+    "title": "Glass",
+    "group": "Dry recyclable",
+    "tips": [
+      "Empty and rinse bottles and jars.",
+      "Wrap broken glass safely so nobody gets hurt.",
+      "Glass can be recycled many times, so keep it separate."
+    ]
+  },
+  "metal": {
+    "title": "Metal",
+    "group": "Dry recyclable",
+    "tips": [
+      "Empty and rinse cans and tins.",
+      "Metal scrap is usually collected by scrap dealers.",
+      "Keep sharp metal pieces wrapped or in a closed bag."
+    ]
+  },
+  "paper": {
+    "title": "Paper",
+    "group": "Dry recyclable",
+    "tips": [
+      "Keep paper clean and dry.",
+      "Wet, greasy or very dirty paper is usually not recyclable.",
+      "Newspapers, notebooks and office paper can be collected together."
+    ]
+  },
+  "plastic": {
+    "title": "Plastic",
+    "group": "Dry recyclable",
+    "tips": [
+      "Empty the item and give it a quick rinse.",
+      "Check the number in the recycling triangle on the item and your local rules.",
+      "Do not mix plastic with food waste.",
+      "Reduce single-use plastic where you can, and reuse bottles and bags."
+    ]
+  },
+  "shoes": {
+    "title": "Shoes",
+    "group": "Reuse / donate",
+    "tips": [
+      "Shoes in good condition can be donated or passed on.",
+      "Tie pairs together so they stay together.",
+      "Worn-out shoes usually go in general waste."
+    ]
+  },
+  "trash": {
+    "title": "General trash",
+    "group": "General waste",
+    "tips": [
+      "This item looks like general waste that is not easily recyclable.",
+      "If you are not sure, check the item and your local rules before throwing it away."
+    ]
+  }
+}
